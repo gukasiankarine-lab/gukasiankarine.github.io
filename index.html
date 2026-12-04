@@ -2386,70 +2386,75 @@ details[open] summary:after {
     <div class="source-note">
       Елена Игоревна, спасибо большое. Занятия были очень интересные и полезные. 
     </div>
-<div class="flower-garden" aria-hidden="true">
-  <span>🌷</span><span>🌼</span><span>🌸</span>
-  <span>🌺</span><span>🌻</span><span>🪷</span>
-  <span>💐</span><span>🌹</span><span>🏵️</span>
-  <span>🌼</span><span>🌷</span><span>🌸</span>
-  <span>🌻</span><span>🌺</span><span>🪻</span>
-  <span>🌹</span><span>🌼</span><span>🪷</span>
-  <span>🌸</span><span>🌷</span><span>🏵️</span>
-  <span>🌺</span><span>🌻</span><span>💮</span>
-  <span>🌼</span><span>🌹</span><span>🌸</span>
-  <span>🪻</span><span>🌷</span><span>🌺</span>
-</div>
+<!-- Цветочная поляна в самом конце сайта -->
+<section class="flower-garden" aria-label="Цветочная поляна">
+  <div class="flower-row">
+    <span>🌷</span><span>🌼</span><span>🌸</span>
+    <span>🌺</span><span>🌻</span><span>🪷</span>
+    <span>🌹</span><span>🪻</span><span>💮</span>
+    <span>🏵️</span><span>🌼</span><span>🌷</span>
+    <span>🌸</span><span>🌺</span><span>🌻</span>
+  </div>
+  <div class="flower-row second-row">
+    <span>🌸</span><span>🌹</span><span>🌼</span>
+    <span>🪻</span><span>🌷</span><span>🌺</span>
+    <span>🌻</span><span>💮</span><span>🪷</span>
+    <span>🌼</span><span>🏵️</span><span>🌸</span>
+    <span>🌹</span><span>🌷</span><span>🌺</span>
+  </div>
+</section>
 
 <style>
 .flower-garden {
-  position: fixed;
-  bottom: 0;
-  left: 0;
   width: 100%;
-  min-height: 85px;
-  padding: 8px 12px 12px;
+  margin: 65px auto 0;
+  padding: 20px 10px 30px;
+  box-sizing: border-box;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    #eeecdf
+  );
+  border-radius: 25px 25px 0 0;
+}
+
+.flower-row {
   display: flex;
   justify-content: space-around;
-  align-items: flex-end;
+  align-items: center;
   flex-wrap: wrap;
-  gap: 3px 7px;
-  background: linear-gradient(
-    to top,
-    rgba(235, 231, 211, .96),
-    rgba(235, 231, 211, .0)
-  );
-  z-index: 1000;
-  pointer-events: none;
-  box-sizing: border-box;
+  gap: 12px;
 }
 
-.flower-garden span {
+.flower-row span {
   display: inline-block;
-  font-size: clamp(20px, 3vw, 34px);
-  transform-origin: bottom center;
+  font-size: clamp(24px, 4vw, 42px);
   animation: flower-sway 3s ease-in-out infinite;
   transition: transform .3s ease;
+  cursor: default;
 }
 
-.flower-garden span:nth-child(3n) {
-  animation-delay: .4s;
+.flower-row span:hover {
+  transform: scale(1.35) rotate(10deg);
 }
-.flower-garden span:nth-child(3n + 1) {
-  animation-delay: .9s;
+
+.flower-row span:nth-child(3n) {
+  animation-delay: .5s;
 }
-.flower-garden span:nth-child(4n) {
-  animation-duration: 4s;
+
+.flower-row span:nth-child(4n) {
+  animation-delay: 1s;
+}
+
+.second-row {
+  margin-top: 12px;
 }
 
 @keyframes flower-sway {
-  0%, 100% { transform: rotate(-5deg) translateY(0); }
-  50% { transform: rotate(5deg) translateY(-5px); }
+  0%, 100% { transform: rotate(-5deg); }
+  50% { transform: rotate(5deg) translateY(-4px); }
 }
-
-@media (max-width: 600px) {
-  .flower-garden {
-    min-height: 100px;
-    gap: 2px 4px;
-  }
+</style>
 }
 </style>
   <p>Немного красоты среди важных дел</p>
