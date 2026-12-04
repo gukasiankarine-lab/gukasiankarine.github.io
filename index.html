@@ -2386,97 +2386,75 @@ details[open] summary:after {
     <div class="source-note">
       Елена Игоревна, спасибо большое. Занятия были очень интересные и полезные. 
     </div>
-<section class="flower-section">
-  <div class="bouquet">
-    <div class="flower flower-one">🌷</div>
-           <div class="flower flower-two">🌼</div>
-                  <div class="flower flower-three">🌸</div>
-       <div class="flower flower-four">🌷</div>
+<div class="flower-garden" aria-hidden="true">
+  <span>🌷</span><span>🌼</span><span>🌸</span>
+  <span>🌺</span><span>🌻</span><span>🪷</span>
+  <span>💐</span><span>🌹</span><span>🏵️</span>
+  <span>🌼</span><span>🌷</span><span>🌸</span>
+  <span>🌻</span><span>🌺</span><span>🪻</span>
+  <span>🌹</span><span>🌼</span><span>🪷</span>
+  <span>🌸</span><span>🌷</span><span>🏵️</span>
+  <span>🌺</span><span>🌻</span><span>💮</span>
+  <span>🌼</span><span>🌹</span><span>🌸</span>
+  <span>🪻</span><span>🌷</span><span>🌺</span>
+</div>
 
-              <div class="flower flower-two">🌼</div>
-                                 <div class="flower flower-three">🌸</div>
-                                       <div class="flower flower-four">🌷</div>
-                        <div class="flower flower-five">🌺</div>
-                             <div class="flower flower-one">🌷</div>
-                                <div class="flower flower-two">🌼</div>
-       <div class="flower flower-three">🌸</div>
-          <div class="flower flower-four">🌷</div>
-                     <div class="flower flower-five">🌺</div>
-                 <div class="flower flower-one">🌷</div>
-            <div class="flower flower-two">🌼</div>
-                           <div class="flower flower-three">🌸</div>
-                                     <div class="flower flower-four">🌷</div>
-                                         <div class="flower flower-five">🌺</div>
-  </div>
+<style>
+.flower-garden {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  min-height: 85px;
+  padding: 8px 12px 12px;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 3px 7px;
+  background: linear-gradient(
+    to top,
+    rgba(235, 231, 211, .96),
+    rgba(235, 231, 211, .0)
+  );
+  z-index: 1000;
+  pointer-events: none;
+  box-sizing: border-box;
+}
+
+.flower-garden span {
+  display: inline-block;
+  font-size: clamp(20px, 3vw, 34px);
+  transform-origin: bottom center;
+  animation: flower-sway 3s ease-in-out infinite;
+  transition: transform .3s ease;
+}
+
+.flower-garden span:nth-child(3n) {
+  animation-delay: .4s;
+}
+.flower-garden span:nth-child(3n + 1) {
+  animation-delay: .9s;
+}
+.flower-garden span:nth-child(4n) {
+  animation-duration: 4s;
+}
+
+@keyframes flower-sway {
+  0%, 100% { transform: rotate(-5deg) translateY(0); }
+  50% { transform: rotate(5deg) translateY(-5px); }
+}
+
+@media (max-width: 600px) {
+  .flower-garden {
+    min-height: 100px;
+    gap: 2px 4px;
+  }
+}
+</style>
   <p>Немного красоты среди важных дел</p>
 </section>
 
-<style>
-.flower-section {
-  text-align: center;
-  padding: 35px 20px;
-  color: #596044;
-  background: #f5f2e9;
-  border-radius: 22px;
-  margin: 35px auto;
-  max-width: 650px;
-}
-
-.bouquet {
-  position: relative;
-  height: 190px;
-  width: 230px;
-  margin: auto;
-}
-
-.flower {
-  position: absolute;
-  font-size: 48px;
-  transform-origin: bottom center;
-  transition: transform .4s ease;
-  animation: sway 3s ease-in-out infinite;
-}
-
-.flower:hover {
-  transform: scale(1.25) rotate(8deg);
-}
-
-.flower-one { left: 35px; top: 35px; animation-delay: .2s; }
-.flower-two { left: 85px; top: 5px; animation-delay: .5s; }
-.flower-three { left: 125px; top: 40px; animation-delay: .8s; }
-.flower-four { left: 65px; top: 75px; animation-delay: 1s; }
-.flower-five { left: 155px; top: 85px; animation-delay: .4s; }
-
-.leaves {
-  position: absolute;
-  top: 105px;
-  left: 65px;
-  font-size: 65px;
-  z-index: 0;
-}
-
-.bouquet-wrap {
-  position: absolute;
-  bottom: 0;
-  left: 75px;
-  width: 85px;
-  height: 55px;
-  background: linear-gradient(135deg, #c8b58c, #8b956c);
-  clip-path: polygon(10% 0, 90% 0, 65% 100%, 35% 100%);
-  border-radius: 5px;
-}
-
-.flower-section p {
-  font-family: Georgia, serif;
-  font-size: 18px;
-  font-style: italic;
-  margin-top: 15px;
-}
-
-@keyframes sway {
-  0%, 100% { rotate: -4deg; }
-  50% { rotate: 5deg; }
-}
 </style>
   </main>
 </div>
