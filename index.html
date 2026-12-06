@@ -1,0 +1,614 @@
+<!doctype html>
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#f2f5f0" name="theme-color"/>
+<meta content="Правовое заключение о целесообразности приобретения земельного участка 50:08:0090218:791. Гукасян Карине, МГУ имени М.В. Ломоносова." name="description"/>
+<title>Правовое заключение — Гукасян Карине</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+:root {
+  --forest: #24483d;
+  --forest-deep: #19382f;
+  --forest-soft: #3e6657;
+  --sage: #e8eee7;
+  --sage-2: #f0f3ed;
+  --paper: #fffefa;
+  --paper-ink: #2c3b33;
+  --muted: #718078;
+  --line: #dce4dc;
+  --teal: #6f9b8c;
+  --teal-soft: #e7f0eb;
+  --olive: #858b67;
+  --shadow: 0 12px 32px rgba(34, 57, 46, .06);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 112px; }
+body {
+  margin: 0;
+  min-width: 320px;
+  overflow-x: hidden;
+  color: var(--paper-ink);
+  background: #f3f5f1;
+  font-family: 'DM Sans', Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.75;
+}
+a { color: #426d5d; }
+button { font: inherit; }
+
+.progress-track {
+  position: fixed; inset: 0 0 auto; height: 3px;
+  background: rgba(36, 72, 61, .08); z-index: 60;
+}
+.progress-fill {
+  height: 100%; width: 0; background: #789a86;
+  transition: width .12s linear;
+}
+
+.topbar {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(249, 251, 247, .96);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(12px);
+}
+.topbar-inner {
+  width: min(1240px, 100%); min-height: 58px; margin: auto;
+  padding: 9px 26px; display: flex; align-items: center;
+  justify-content: space-between; gap: 18px;
+}
+.brand {
+  display: flex; align-items: center; gap: 10px; white-space: nowrap;
+  color: var(--forest); font-size: 10px; font-weight: 700;
+  letter-spacing: .14em; text-transform: uppercase;
+}
+.brand-mark {
+  width: 30px; height: 30px; display: grid; place-items: center;
+  border-radius: 9px; background: #e1ebe2; color: var(--forest);
+  font: 500 17px Georgia, serif; border: 1px solid #d5e1d6;
+}
+.top-link {
+  padding: 7px 12px; color: var(--forest-soft); text-decoration: none;
+  border: 1px solid var(--line); border-radius: 999px; font-size: 11px;
+  transition: background .2s, border-color .2s;
+}
+.top-link:hover { background: var(--sage); border-color: #bfcec1; }
+
+.hero {
+  position: relative; min-height: 590px; display: flex; align-items: center;
+  padding: 84px 28px 88px; overflow: hidden;
+  color: var(--forest); background: linear-gradient(115deg, #e8eee7 0%, #f1f4ef 58%, #e7efeb 100%);
+  border-bottom: 1px solid #dfe7df;
+}
+.hero-inner { width: min(1080px, 100%); margin: 0 auto; position: relative; z-index: 2; }
+.hero-orb {
+  position: absolute; border-radius: 50%; pointer-events: none;
+  border: 1px solid rgba(92, 130, 110, .13);
+}
+.orb-a { width: min(62vw, 650px); aspect-ratio: 1; right: -5%; top: -15%; }
+.orb-b { width: min(40vw, 410px); aspect-ratio: 1; right: 12%; top: 8%; border-color: rgba(133, 139, 103, .14); }
+.hero-kicker {
+  display: inline-flex; align-items: center; gap: 9px;
+  color: #627c6d; font-size: 10px; font-weight: 700;
+  letter-spacing: .17em; text-transform: uppercase;
+}
+.hero-kicker:before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: #829b87; }
+.hero h1 {
+  max-width: 930px; margin: 23px 0 18px;
+  color: var(--forest-deep); font: 500 clamp(43px, 7.6vw, 82px)/1.08 'Playfair Display', Georgia, serif;
+  letter-spacing: -.035em;
+}
+.hero-subtitle {
+  max-width: 770px; margin: 0; color: #536b5e;
+  font: 400 clamp(18px, 2.2vw, 23px)/1.58 'Playfair Display', Georgia, serif;
+}
+.hero-meta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+.meta-card {
+  min-width: 190px; max-width: 355px; padding: 13px 17px;
+  border: 1px solid #d6e0d7; border-radius: 12px;
+  background: rgba(255, 255, 252, .67);
+}
+.meta-card span {
+  display: block; margin-bottom: 5px; color: #7a897e;
+  font-size: 9px; font-weight: 700; letter-spacing: .15em; text-transform: uppercase;
+}
+.meta-card strong { color: #314d40; font-size: 12px; font-weight: 600; line-height: 1.55; }
+.hero-cta {
+  display: inline-flex; align-items: center; gap: 12px; margin-top: 34px;
+  padding: 12px 18px; border-radius: 7px; text-decoration: none;
+  color: #f7faf6; background: var(--forest); font-size: 12px; font-weight: 600;
+  transition: background .2s, transform .2s;
+}
+.hero-cta:hover { background: #365f50; transform: translateY(-2px); }
+.hero-foot {
+  position: absolute; bottom: 22px; left: 0; right: 0; text-align: center;
+  color: #87958a; font-size: 9px; letter-spacing: .12em; text-transform: uppercase;
+}
+
+.chapter-nav-wrap {
+  position: sticky; top: 58px; z-index: 40;
+  background: rgba(249, 251, 247, .97); border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(12px);
+}
+.chapter-nav {
+  width: min(1240px, 100%); margin: auto; padding: 8px 20px;
+  display: flex; gap: 5px; overflow-x: auto; scrollbar-width: thin;
+  scrollbar-color: #c4d2c7 transparent;
+}
+.chapter-tab {
+  flex: 0 0 auto; display: inline-flex; align-items: center; gap: 8px;
+  padding: 8px 10px; border: 1px solid transparent; border-radius: 7px;
+  color: #69786e; text-decoration: none; white-space: nowrap;
+  transition: color .18s, background .18s, border-color .18s;
+}
+.chapter-tab span { color: #89978b; font-size: 9px; letter-spacing: .08em; }
+.chapter-tab b { font-size: 10px; font-weight: 500; }
+.chapter-tab:hover, .chapter-tab.active {
+  color: var(--forest); background: #edf2ec; border-color: #dfe7df;
+}
+.chapter-tab.active span { color: var(--olive); }
+
+.report-wrap {
+  width: min(1060px, 100%); margin: 0 auto; padding: 46px 24px 80px;
+}
+.chapter {
+  display: block !important; visibility: visible !important; opacity: 1 !important;
+  margin: 0 0 64px; scroll-margin-top: 126px; animation: none !important;
+}
+.chapter:last-child { margin-bottom: 16px; }
+.chapter-topline {
+  display: flex; justify-content: space-between; gap: 12px;
+  margin: 0 4px 11px; color: #839087;
+  font-size: 9px; letter-spacing: .15em; text-transform: uppercase;
+}
+.chapter-index { color: var(--olive); }
+.chapter-title {
+  margin: 0 0 21px; padding: 0 4px 19px;
+  color: var(--forest-deep); border-bottom: 1px solid #d8e2d9;
+  font: 500 clamp(28px, 4.5vw, 42px)/1.2 'Playfair Display', Georgia, serif;
+  letter-spacing: -.02em;
+}
+.chapter-content {
+  padding: clamp(22px, 4vw, 44px);
+  overflow: hidden; color: var(--paper-ink);
+  background: var(--paper); border: 1px solid #e1e7df;
+  border-radius: 13px; box-shadow: var(--shadow);
+}
+.chapter-content p {
+  margin: 0 0 16px; color: #34463b; font-size: 14px;
+  line-height: 1.82; white-space: pre-line; overflow-wrap: anywhere;
+}
+.chapter-content p.long-copy { font-size: 14px; }
+.doc-subheading {
+  margin: 30px 0 13px; color: #496d5c;
+  font: 500 clamp(19px, 2.7vw, 25px)/1.35 'Playfair Display', Georgia, serif;
+}
+.doc-subheading:first-child { margin-top: 0; }
+.conclusions-label {
+  display: inline-flex; margin: 22px 0 9px; padding: 5px 10px;
+  border-radius: 5px; color: #5d725e; background: #edf2e9;
+  font-size: 9px; letter-spacing: .12em; text-transform: uppercase;
+}
+.letter-point {
+  margin: 14px 0; padding: 12px 15px; border-left: 3px solid #9da782;
+  background: #f3f5ef; border-radius: 0 7px 7px 0;
+}
+.doc-list-item {
+  display: grid; grid-template-columns: 16px 1fr; gap: 9px;
+  margin: 8px 0 11px; color: #344c3e; font-size: 14px; line-height: 1.8;
+}
+.list-marker { color: #8d9872; font-size: 12px; padding-top: 5px; }
+.doc-bullets { margin: 0 0 17px; padding-left: 24px; color: #344c3e; font-size: 14px; line-height: 1.8; }
+.doc-bullets li { padding: 3px 0 3px 4px; }
+.figure-caption { text-align: center !important; color: #78877c !important; font-size: 12px !important; font-style: italic; margin-top: -3px !important; }
+.source-line {
+  padding: 11px 14px; background: #f3f6f1; border: 1px solid #e2e9e0;
+  border-radius: 8px; font-size: 12px !important;
+}
+.source-link { color: #477363; text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.source-link:hover { color: #7b8660; }
+
+.table-scroll {
+  width: 100%; overflow-x: auto; margin: 22px 0 27px;
+  border: 1px solid #dce5dc; border-radius: 9px;
+  background: #fffefa;
+}
+.data-table { width: 100%; min-width: 540px; border-collapse: collapse; font-size: 12px; line-height: 1.65; }
+.data-table th { background: #e9efe9; color: #355444; font-weight: 700; text-align: left; }
+.data-table td, .data-table th { padding: 12px 14px; border-bottom: 1px solid #e3e9e2; vertical-align: top; }
+.data-table tr:nth-child(even) td { background: #fafbf8; }
+.data-table tr:hover td { background: #f0f4ee; }
+.data-table tr:last-child td { border-bottom: 0; }
+.data-table p { margin: 0 0 6px; color: #394b40; font-size: 12px; line-height: 1.6; }
+.data-table .evidence { margin: 11px 0; }
+.empty-cell { color: #92a097; }
+.cell-list { margin: 0 0 6px; padding-left: 8px; }
+
+.evidence {
+  max-width: 100%; margin: 25px auto 28px; padding: 9px;
+  border: 1px solid #e0e7df; border-radius: 10px;
+  background: #fafbf8; box-shadow: 0 5px 18px rgba(37, 61, 47, .045);
+}
+.evidence-open {
+  display: block; width: 100%; padding: 0; border: 0;
+  border-radius: 6px; overflow: hidden; background: #f4f6f2; cursor: zoom-in;
+}
+.evidence img {
+  display: block; width: 100%; height: auto; max-height: 720px;
+  object-fit: contain; background: #f8faf6; border-radius: 6px;
+  transition: transform .3s ease;
+}
+.evidence-open:hover img { transform: scale(1.006); }
+.evidence figcaption {
+  display: flex; justify-content: space-between; gap: 10px;
+  padding: 8px 3px 1px; color: #849087; font-size: 9px; letter-spacing: .05em;
+}
+.evidence-index { color: #698775; font-weight: 700; letter-spacing: .1em; }
+
+.footer {
+  position: relative; padding: 58px 20px 34px; overflow: hidden;
+  text-align: center; color: var(--forest); background: #e8eee7;
+  border-top: 1px solid #d8e2d9;
+}
+.footer:before {
+  content: ''; position: absolute; left: 50%; top: -190px; transform: translateX(-50%);
+  width: 560px; height: 300px; pointer-events: none;
+  background: radial-gradient(ellipse, rgba(113, 154, 131, .10), transparent 70%);
+}
+.footer-kicker { color: #758579; font-size: 9px; letter-spacing: .18em; text-transform: uppercase; }
+.footer h2 {
+  position: relative; margin: 13px 0 8px; color: var(--forest-deep);
+  font: 500 clamp(29px, 4.7vw, 46px)/1.2 'Playfair Display', Georgia, serif;
+}
+.footer-thanks {
+  color: #647568; font: italic 16px/1.5 'Playfair Display', Georgia, serif;
+}
+.flower-garden { max-width: 900px; margin: 30px auto 0; padding: 12px 10px 4px; }
+.flower-row { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: clamp(9px, 2.1vw, 21px); }
+.flower-row span { display: inline-block; font-size: clamp(24px, 3.8vw, 39px); animation: sway 5s ease-in-out infinite; transition: transform .25s; }
+.flower-row span:hover { transform: translateY(-4px) scale(1.08); }
+.flower-row span:nth-child(3n) { animation-delay: -1.2s; }
+.flower-row span:nth-child(4n) { animation-delay: -2.4s; }
+.footer-small { position: relative; margin-top: 23px; color: #7c897f; font-size: 10px; }
+
+.modal {
+  position: fixed; inset: 0; z-index: 100; display: none; place-items: center;
+  padding: 24px; background: rgba(23, 39, 31, .88);
+}
+.modal.open { display: grid; animation: fadeIn .2s ease; }
+.modal img {
+  max-width: min(96vw, 1500px); max-height: 88vh;
+  object-fit: contain; border-radius: 7px; background: #fff;
+}
+.modal-close {
+  position: absolute; top: 18px; right: 22px; width: 40px; height: 40px;
+  color: #fff; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.35);
+  border-radius: 50%; font-size: 21px; cursor: pointer;
+}
+
+@keyframes sway { 0%,100% { transform: rotate(-3deg) translateY(0); } 50% { transform: rotate(3deg) translateY(-3px); } }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+@media (max-width: 720px) {
+  html { scroll-padding-top: 104px; }
+  .topbar-inner { min-height: 52px; padding: 8px 13px; }
+  .brand { font-size: 8px; letter-spacing: .1em; }
+  .brand-mark { width: 27px; height: 27px; }
+  .top-link { padding: 6px 9px; font-size: 10px; }
+  .hero { min-height: 540px; padding: 60px 19px 78px; }
+  .hero h1 { font-size: clamp(42px, 11vw, 65px); }
+  .hero-meta { gap: 9px; margin-top: 26px; }
+  .meta-card { flex: 1 1 100%; min-width: 0; max-width: 100%; padding: 10px 13px; }
+  .hero-cta { margin-top: 26px; }
+  .hero-foot { padding: 0 10px; font-size: 8px; }
+  .chapter-nav-wrap { top: 52px; }
+  .chapter-nav { padding: 7px 10px; gap: 3px; }
+  .chapter-tab { padding: 7px 8px; gap: 6px; }
+  .chapter-tab b { font-size: 9px; }
+  .report-wrap { padding: 31px 12px 56px; }
+  .chapter { margin-bottom: 44px; scroll-margin-top: 112px; }
+  .chapter-title { font-size: 29px; padding-bottom: 15px; }
+  .chapter-topline { font-size: 8px; }
+  .chapter-content { padding: 20px 16px; border-radius: 10px; }
+  .chapter-content p, .doc-list-item, .doc-bullets { font-size: 13px; }
+  .data-table { min-width: 490px; font-size: 11px; }
+  .data-table td, .data-table th { padding: 10px 11px; }
+  .footer { padding: 47px 14px 30px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+@media print {
+  body { background: #fff; color: #222; }
+  .progress-track, .topbar, .chapter-nav-wrap, .hero-cta, .modal { display: none !important; }
+  .hero { min-height: auto; padding: 35px 20px; background: #eef2ec; }
+  .hero h1 { color: #19382f; }
+  .report-wrap { margin: 0; padding: 0; max-width: none; }
+  .chapter { display: block !important; break-before: page; }
+  .chapter-content { box-shadow: none; border: 1px solid #ddd; }
+  .chapter-title { color: #19382f; }
+  .footer { break-before: page; }
+  .evidence img { max-height: 500px; }
+}
+</style>
+</head>
+<body>
+<div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+<header class="topbar"><div class="topbar-inner">
+<div class="brand"><span class="brand-mark">К</span><span>МГУ · Юридический факультет</span></div>
+<div class="top-actions"><a class="top-link" href="#top">К началу ↑</a></div>
+</div></header>
+<section class="hero" id="top">
+<div class="hero-orb orb-a"></div><div class="hero-orb orb-b"></div>
+<div class="hero-inner">
+<div class="hero-kicker">Анализ правового режима земельного участка</div>
+<h1>ПРАВОВОЕ ЗАКЛЮЧЕНИЕ</h1>
+<p class="hero-subtitle">о целесообразности приобретения земельного участка с кадастровым номером 50:08:0090218:791, расположенного в составе коттеджного поселка «Рига Фэмели» <a class="source-link" href="https://riga-family.ru/" rel="noopener" target="_blank">https://riga-family.ru/</a></p>
+<div class="hero-meta">
+<div class="meta-card"><span>Подготовила</span><strong>Гукасян Карине<br/>студентка 417 группы юридического факультета<br/>МГУ имени М. В. Ломоносова</strong></div>
+<div class="meta-card"><span>Кадастровый номер</span><strong>50:08:0090218:791</strong></div>
+<div class="meta-card"><span>Объект исследования</span><strong>Коттеджный посёлок «Рига Фэмели»<br/>Московская область, Истринский округ</strong></div>
+</div>
+<a class="hero-cta" href="#chapter-01" id="startReading">Перейти к заключению ↓</a>
+</div>
+<div class="hero-foot">Прокрутите вниз, чтобы прочитать заключение</div>
+</section>
+<div class="chapter-nav-wrap" id="chapters"><nav aria-label="Навигация по разделам" class="chapter-nav"><a aria-label="Перейти к разделу 1: Росреестр и ЕГРН" class="chapter-tab" href="#chapter-01"><span>01</span><b>Росреестр и ЕГРН</b></a><a aria-label="Перейти к разделу 2: Кадастровая карта" class="chapter-tab" href="#chapter-02"><span>02</span><b>Кадастровая карта</b></a><a aria-label="Перейти к разделу 3: Геопортал" class="chapter-tab" href="#chapter-03"><span>03</span><b>Геопортал</b></a><a aria-label="Перейти к разделу 4: ПЗЗ и генплан" class="chapter-tab" href="#chapter-04"><span>04</span><b>ПЗЗ и генплан</b></a><a aria-label="Перейти к разделу 5: Кадастровая стоимость" class="chapter-tab" href="#chapter-05"><span>05</span><b>Кадастровая стоимость</b></a><a aria-label="Перейти к разделу 6: Земельный налог" class="chapter-tab" href="#chapter-06"><span>06</span><b>Земельный налог</b></a><a aria-label="Перейти к разделу 7: Анализ стоимости" class="chapter-tab" href="#chapter-07"><span>07</span><b>Анализ стоимости</b></a><a aria-label="Перейти к разделу 8: Плюсы приобретения" class="chapter-tab" href="#chapter-08"><span>08</span><b>Плюсы приобретения</b></a><a aria-label="Перейти к разделу 9: Правовые риски" class="chapter-tab" href="#chapter-09"><span>09</span><b>Правовые риски</b></a><a aria-label="Перейти к разделу 10: Итоговая рекомендация" class="chapter-tab" href="#chapter-10"><span>10</span><b>Итоговая рекомендация</b></a></nav></div>
+<main class="report-wrap"><section class="chapter" id="chapter-01">
+<div class="chapter-topline"><span>ПРАВОВОЕ ИССЛЕДОВАНИЕ</span><span class="chapter-index">РАЗДЕЛ 01 / 10</span></div>
+<h2 class="chapter-title">1. Информация с сайта Росреестра</h2>
+<div class="chapter-content"><p class="">Согласно выписке из Единого государственного реестра недвижимости об основных характеристиках объекта недвижимости от 19.11.2026 г. (рис. 1):</p>
+<div class="table-scroll"><table class="data-table"><tbody><tr><th><p>Кадастровый номер присвоен</p></th><th><p>15.04.2022</p></th></tr><tr><td><p>Площадь ЗУ, м²</p></td><td><p>1393 +/- 13</p></td></tr><tr><td><p>Кадастровая стоимость, руб.</p></td><td><p>1480842.58</p></td></tr><tr><td><p>Кадастровые номера объектов недвижимости, из которых образован объект недвижимости: </p></td><td><p>50:08:0090218:160; 50:08:0090218:166; 50:08:0090218:162; 50:08:0090218:163; 50:08:0090218:164; 50:08:0090218:165; 50:08:0090218:161</p></td></tr><tr><td><p>Категория земель</p></td><td><p>Земли сельскохозяйственного назначения</p></td></tr><tr><td><p>Вид разрешенного использования</p></td><td><p>Для дачного хозяйства</p></td></tr><tr><td><p>Сведения</p></td><td><p>ЗУ полностью расположен в границах третьего пояса зоны санитарной охраны источников питьевого и хозяйственно-бытового водоснабжения (подольско - мячковский водоносный комплекс, скважины № Г-20-14 и № Г-21-14).</p><p>Запрещается: закачка отработанных вод в подземные горизонты, подземное складирование твердых отходов, разработка недр, размещение складов ГСМ, ядохимикатов, минеральных удобрений, накопителей промстоков и шламохранилищ.</p><p>Некоторые виды деятельности допускаются — при условии, что будут выполнены специальные мероприятия по защите водоносного горизонта от загрязнения, и при наличии санитарно-эпидемиологического заключения (с учетом заключения органов геологического контроля).</p><p>Срок действия - не установлен</p></td></tr><tr><td><p>Особые отметки</p></td><td><p>Доступ к ЗУ обеспечивается посредством других ЗУ с кадастровыми номерами: </p><p>50:08:0090218:235,</p><p>50:08:0090218:253, </p><p>50:08:0090218:279, </p><p>50:08:0090218:629. </p><p>С 10.11.2025 г. ограничения прав на ЗУ. Цель ограничения – установление зоны санитарной охраны источника питьевого и хозяйственно-бытового водоснабжения.</p><p>Сведения о частях земельного участка, отсутствуют. Значит, на участок не наложены сервитуты, аренды или охранные зоны в виде частей.</p></td></tr></tbody></table></div>
+<h3 class="doc-subheading">1.1. Выписка из ЕГРН</h3>
+<figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image1.webp" type="button"><img alt="Иллюстрация 1 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image1.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 01</span><span>Иллюстрация из исходного заключения</span></figcaption></figure>
+<figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image2.webp" type="button"><img alt="Иллюстрация 2 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image2.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 02</span><span>Иллюстрация из исходного заключения</span></figcaption></figure>
+<figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image3.webp" type="button"><img alt="Иллюстрация 3 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image3.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 03</span><span>Иллюстрация из исходного заключения</span></figcaption></figure>
+<p class="figure-caption">(Рис. 1)</p>
+<p class="">Согласно выписке из Единого государственного реестра недвижимости о переходе прав на объект недвижимости от 19.11.2026 г. (рис.2): </p>
+<div class="doc-list-item"><span aria-hidden="true" class="list-marker">✦</span><div>ЗУ никому ранее не принадлежал на праве собственности.</div></div>
+<div class="doc-list-item"><span aria-hidden="true" class="list-marker">✦</span><div>Заявленные в судебном порядке права требования, аресты отсутствуют.</div></div>
+<figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image4.webp" type="button"><img alt="Иллюстрация 4 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image4.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 04</span><span>Иллюстрация из исходного заключения</span></figcaption></figure>
+<p class="figure-caption">(Рис. 2)</p>
+<p class="">Справочная информация сайта rosreestr.gov.ru по объектам недвижимости в режиме online полностью совпадает с информацией из выписки ЕГРН (рис. 3).</p>
+<p class="figure-caption"> (Рис. 3)</p>
+<figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image5.webp" type="button"><img alt="Иллюстрация 5 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image5.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 05</span><span>Иллюстрация из исходного заключения</span></figcaption></figure>
+<h3 class="doc-subheading">1.2. Правовой режим земель сельскохозяйственного назначения</h3>
+<p class="">Правовой режим земель сельскохозяйственного назначения (далее — земли с/х назначения) регулируется Земельным кодексом РФ (далее — ЗК РФ) и Федеральным законом от 24.07.2002 № 101-ФЗ «Об обороте земель сельскохозяйственного назначения» (далее — № 101-ФЗ). На основании статей 77, 78 ЗК РФ и статьи 1 № 101-ФЗ земли с/х назначения можно разделить на две группы:</p>
+<p class="letter-point">А. Земли, правовой режим которых регулируется № 101-ФЗ, на которых запрещается жилая застройка. Это земли сельхозугодий, используемые для промышленного с/х производства, то есть сельское хозяйство в промышленных целях и масштабах; – земельные участки, предоставленные крестьянским (фермерским) хозяйствам (с 1 марта 2022 года допускается строительство жилого дома фермера — ст. 40.1 ФЗ «О крестьянском (фермерском) хозяйстве»).</p>
+<p class="letter-point">Б. Земли, не подпадающие под действие № 101-ФЗ (ч. 2 п. 1 ст. 1 данного закона): садовые и огородные земельные участки (далее — ЗУ), ЗУ для личного подсобного хозяйства, для гаражного строительства, а также ЗУ, на которых расположены объекты недвижимого имущества (ЗУ для индивидуального жилищного строительства, для малоэтажного жилищного строительства).</p>
+<p class="">В действующей редакции перечня отсутствуют ЗУ с видами разрешенного использования «под дачное строительство» и «для дачного хозяйства» (далее — дачные ЗУ). Это является следствием принятия Федерального закона от 29.07.2017 № 217-ФЗ «О ведении гражданами садоводства…», который исключил из земельного законодательства понятие «дачный участок».</p>
+<p class="long-copy">Разрешенное использование, установленное до дня утверждения классификатора видов разрешенного использования, признается действительным вне зависимости от его соответствия классификатору (ФЗ от 23.06.2014 № 171-ФЗ, ст. 34, ч. 11). Более того, ч. 7 ст. 54 № 217-ФЗ прямо устанавливает: вид разрешенного использования «для дачного хозяйства» (как и «под дачное строительство», «дачный земельный участок») признается равнозначным видам «садовый земельный участок», «для садоводства», «для ведения садоводства», а участки с такими ВРИ считаются садовыми земельными участками.</p>
+<p class="">До 2019 года дачные ЗУ входили в перечень исключений из действия № 101-ФЗ (ч. 2 п. 1 ст. 1) и допускали жилое строительство. После 2019 года дачные ЗУ перешли в категорию садовых ЗУ, на которых в силу ст. 3 и 23 № 217-ФЗ допускается размещение жилых домов, садовых домов, хозяйственных построек и гаражей. В жилом доме на садовом участке допускается регистрация по месту жительства (ст. 3 № 217-ФЗ).</p>
+<p class="">Анализируемый земельный участок расположен в составе земель категории «земли сельскохозяйственного назначения» и имеет вид разрешенного использования «для дачного хозяйства». Такой ВРИ подлежит признанию равнозначным садовому земельному участку (часть 7 статьи 54 № 217-ФЗ).</p>
+<p class="">Соответственно, на анализируемом участке возможно осуществлять строительство жилого дома, а также регистрировать в нем право собственности и проживание. То, что категория земель — с/х назначение, не является препятствием: садовые ЗУ могут располагаться в составе земель с/х назначения, при этом на них не распространяются ограничения № 101-ФЗ, запрещающие жилую застройку (за исключением ЗУ, предоставленных КФХ).</p>
+<p class="letter-point">В. ЗУ в составе коттеджного поселка</p>
+<p class="">Кадастровый номер ЗУ присвоен 15.04.2022 г. Недвижимость (жилой дом) зарегистрирована 18.12.2025 г. с кадастровым номером: 50:08:0090218:1040. (Рис. 4), в том числе в рамках «дачной амнистии» (действует до 1 марта 2031 года).</p>
+<figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image6.webp" type="button"><img alt="Иллюстрация 6 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image6.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 06</span><span>Иллюстрация из исходного заключения</span></figcaption></figure>
+<p class="figure-caption">(Рис.  4)</p>
+<p class="long-copy">Росреестр специально разъяснял в письме от 19.01.2021 № 13-00023/21: закон не ограничивает применение упрощенного порядка домами, построенными в какой-либо определенный период — он применяется к объектам, созданным как до, так и после вступления закона в силу, независимо от того, получалось ли разрешение на строительство и направлялись ли уведомления. То есть «завершение строительства в 2025 году» — это просто фактическая дата, зафиксированная кадастровым инженером в техплане. Амнистии она не противоречит: регистрация прошла 18.12.2025, в период действия упрощенного порядка, и этого достаточно.</p>
+<h4 class="conclusions-label">Выводы</h4>
+<div class="doc-list-item"><span aria-hidden="true" class="list-marker">✦</span><div>Вид разрешенного использования «для дачного хозяйства» равнозначен садовому земельному участку; запрет на жилое строительство, установленный № 101-ФЗ для сельхозугодий промышленного использования, на такой участок не распространяется.</div></div>
+<div class="doc-list-item"><span aria-hidden="true" class="list-marker">✦</span><div>Жилой дом, построенный и зарегистрированный на анализируемом участке, является законным.</div></div>
+<div class="doc-list-item"><span aria-hidden="true" class="list-marker">✦</span><div>Даты присвоения кадастрового номера (15.04.2022) и регистрации недвижимости (18.12.2025) свидетельствуют о добровольной постановке участка на учет и легализации построенного дома собственником (в том числе в порядке «дачной амнистии»), а не о нарушениях.</div></div>
+<h3 class="doc-subheading">1.3. Жилой дом на анализируемом земельном участке был образован из других объектов недвижимости </h3>
+<p class="">50:08:0090218:160; 50:…:166; 50:…:162; 50:…:163; 50:…:164; 50:…:165; 50:…:161.</p>
+<p class="long-copy">Сведения о кадастровых номерах объектов недвижимости, из которых образован объект, вносятся в ЕГРН в силу п. 5 ч. 4 ст. 8 Федерального закона от 13.07.2015 № 218-ФЗ «О государственной регистрации недвижимости». Порядок заполнения соответствующего реквизита установлен п. 35 Приказа Росреестра от 04.09.2020 № П/0329: в нем указываются кадастровые номера объектов, в результате раздела, выдела или иного соответствующего законодательству действия с которыми образован объект, в отношении которого оформляется выписка. </p>
+<p class="">Поскольку в реквизите указано семь исходных участков одного кадастрового квартала, правовая квалификация, следующая:</p>
+<p class="letter-point">А. Земельный участок 50:08:0090218:791, на котором расположен жилой дом, образован в результате преобразования (ст. 11.2 ЗК РФ) семи исходных участков. При разделе (ст. 11.4 ЗК РФ) один исходный участок дает несколько новых, и в выписке каждого нового участка фигурировал бы один номер. Указание семи номеров характерно для объединения (ст. 11.6 ЗК РФ) либо перераспределения (ст. 11.7 ЗК РФ) — когда несколько участков сливаются в один или обмениваются частями границ. Наиболее вероятный сценарий для коттеджного поселка: застройщик приобрел семь смежных участков и объединил (перепланировал) их в один участок под конкретный домовладение.</p>
+<p class="letter-point">Б. Исходные участки 160–166 прекратили существование как самостоятельные объекты. В силу ч. 3 ст. 41 Закона № 218-ФЗ снятие исходных участков с государственного кадастрового учёта осуществляется одновременно с постановкой на учёт образованных объектов. Права на исходные участки подлежали прекращению с одновременной регистрацией права на образованный участок. </p>
+<p class="letter-point">В. Запись не свидетельствует о дефекте титула. Это штатная техническая отметка о происхождении объекта (его «истории»), а не обременение и не признак незаконности образования участка.</p>
+<p class="">Само по себе образование участка из земель сельскохозяйственного назначения и возведение садового дома на нем допустимы, поскольку участки с ВРИ «для дачного хозяйства» с 01.01.2019 в силу Федерального закона от 29.07.2017 № 217-ФЗ рассматриваются как садовые земельные участки, на которых допускается строительство садовых и жилых домов. </p>
+<h4 class="conclusions-label">Выводы</h4>
+<div class="doc-list-item"><span aria-hidden="true" class="list-marker">✦</span><div>Запись в выписке означает, что земельный участок под жилым домом образован путем преобразования семи исходных участков (наиболее вероятно — объединение либо перераспределение), а не является первично отведенным.</div></div>
+<div class="doc-list-item"><span aria-hidden="true" class="list-marker">✦</span><div>Исходные участки 50:08:0090218:160–166 сняты с учета и юридически не существуют; их «наследницей» выступает текущий участок.</div></div>
+<div class="doc-list-item"><span aria-hidden="true" class="list-marker">✦</span><div>Сама запись правомерна, не является обременением и не порочит титул собственника.</div></div>
+<div class="doc-list-item"><span aria-hidden="true" class="list-marker">✦</span><div>Специфика поселка (сельхозназначение, ВРИ «для дачного хозяйства») накладывает на сделку и эксплуатацию дополнительные требования, которые будут раскрыты далее.</div></div></div>
+
+</section><section class="chapter" id="chapter-02">
+<div class="chapter-topline"><span>ПРАВОВОЕ ИССЛЕДОВАНИЕ</span><span class="chapter-index">РАЗДЕЛ 02 / 10</span></div>
+<h2 class="chapter-title">2. Информация с сайта Публичной кадастровой карты (ПКК)</h2>
+<div class="chapter-content"><p class="letter-point">А. Доступ к ряду земельных участков поселка обеспечивается посредством ЗУ с кадастровыми номерами 50:08:0090218:235, 50:08:0090218:253, 50:08:0090218:279, 50:08:0090218:629 (Рис. 5). Сведения в Публичном кадастровой карте указывают, что указанные земельные участки обустроены и используются как проезды и проходы ко всем объектам поселка. При этом все перечисленные участки имеют категорию «земли сельскохозяйственного назначения» и вид разрешенного использования «для дачного хозяйства». Официально дорогами (линейными объектами) они не зарегистрированы. При анализе ЗУ 50:08:0090218:235 заметно, что на въезде на ЗУ установлен шлагбаум. Следовательно въезд в коттеджный поселок ограничен. </p>
+<p class="">В соответствии с п. 12 ст. 1 ГрК РФ территории общего пользования – территории, которыми беспрепятственно пользуется неограниченный круг лиц (в том числе площади, улицы, проезды, набережные, береговые полосы водных объектов общего пользования, скверы, бульвары).</p>
+<p class="">Пунктом 11 ст. 1 ГрК РФ установлено, что красные линии – линии, которые обозначают существующие, планируемые (изменяемые, вновь образуемые) границы территорий общего пользования и (или) границы территорий, занятых линейными объектами и (или) предназначенных для размещения линейных объектов.</p>
+<p class="">По смыслу приведенных норм земельные участки, отведенные под дороги в коттеджных поселках, не относятся к территориям общего пользования, поскольку они не ограничены в установленном порядке красными линиями.</p>
+<p class="long-copy">Пунктом 6 ч. 3 ст. 26 Федерального закона от 29 июля 2017 г. № 217-ФЗ «О ведении гражданами садоводства и огородничества для собственных нужд и о внесении изменений в отдельные законодательные акты Российской Федерации» предусмотрено, что в целях оказания государственной и муниципальной поддержки садоводства и огородничества органы государственной власти субъектов Российской Федерации и органы местного самоуправления вправе по заявлению товарищества или участников общей долевой собственности на имущество общего пользования, расположенное в границах территории садоводства или огородничества, безвозмездно приобретать в государственную собственность субъекта Российской Федерации или муниципальную собственность такое имущество общего пользования (автомобильные дороги, объекты электросетевого хозяйства, водоснабжения, связи и другие объекты) в случае, если такое имущество в соответствии с федеральным законом может находиться в государственной или муниципальной собственности.</p>
+<p class="">Вместе с тем действующее законодательство не содержит положений, которые бы обязывали частных собственников земельных участков под дорогами в коттеджных поселках передавать эти участки в собственность муниципальных образований.</p>
+<p class="">При таких условиях, когда земельные участки, выделенные под дороги в коттеджных поселках, остаются в частной собственности, вариантом обеспечения возможности пользования этими дорогами остается лишь установление сервитута.</p>
+<p class="">Согласно ст. 274 ГК РФ собственник недвижимого имущества (земельного участка, другой недвижимости) вправе требовать от собственника соседнего земельного участка, а в необходимых случаях и от собственника другого земельного участка (соседнего участка) предоставления права ограниченного пользования соседним участком (сервитута).</p>
+<p class="">Сервитут может устанавливаться для обеспечения прохода и проезда через соседний земельный участок, строительства, реконструкции и (или) эксплуатации линейных объектов, не препятствующих использованию земельного участка в соответствии с разрешенным использованием, а также других нужд собственника недвижимого имущества, которые не могут быть обеспечены без установления сервитута.</p>
+<p class="">Сервитут устанавливается по соглашению между лицом, требующим установления сервитута, и собственником соседнего участка и подлежит регистрации в порядке, установленном для регистрации прав на недвижимое имущество. В случае недостижения соглашения об установлении или условиях сервитута спор разрешается судом по иску лица, требующего установления сервитута.</p>
+<p class="long-copy">В п. 7 Обзора судебной практики по делам об установлении сервитута на земельный участок (утвержден Президиумом Верховного Суда РФ 26 апреля 2017 г.) разъяснено, что сервитут может быть установлен только в случае отсутствия у собственника земельного участка (объекта недвижимости) иной возможности реализовать свое право пользования принадлежащим ему участком (объектом). Аналогичная правовая позиция изложена в Определении Судебной коллегии по гражданским делам Верховного Суда РФ от 11.10.2016 № 18-КГ16-113. Спор касался обеспечения прохода и проезда к объектам недвижимости, расположенным в коттеджном городке, через смежный земельный участок. Верховный Суд обратил внимание на необходимость исследования фактических вариантов подъезда, определения оптимального маршрута и установления сервитута на условиях, которые обеспечивают доступ к недвижимости и одновременно наименее обременительны для собственника обслуживающего участка.</p>
+<h4 class="conclusions-label">Выводы</h4>
+<div class="doc-list-item"><span aria-hidden="true" class="list-marker">✦</span><div>Земельные участки 50:08:0090218:235, :253, :279, :629 находятся в частной собственности и относятся к землям сельскохозяйственного назначения с ВРИ «для дачного хозяйства».</div></div>
+<div class="doc-list-item"><span aria-hidden="true" class="list-marker">✦</span><div>Участки не являются территориями общего пользования, так как их границы не установлены красными линиями.</div></div>
+<div class="doc-list-item"><span aria-hidden="true" class="list-marker">✦</span><div>Единственным доступным правовым способом обеспечения проезда к участкам поселка является установление сервитута по ст. 274 ГК РФ — по соглашению или через суд.</div></div>
+<div class="doc-list-item"><span aria-hidden="true" class="list-marker">✦</span><div>По данным публичной кадастровой карты и выписки ЕГРН указанные участки являются единственным доступным способом проезда, что отвечает критерию необходимости из п. 7 Обзора ВС РФ от 26.04.2017.</div></div>
+<div class="doc-list-item"><span aria-hidden="true" class="list-marker">✦</span><div>Проезд не противоречит ВРИ участков, поэтому требование об установлении сервитута правомерно, а его отсутствие создает риск ограничения доступа, устранимый соглашением или судебным решением.</div></div>
+<div class="table-scroll"><table class="data-table"><tbody><tr><th><p>На Публичной кадастровой карте (ПКК) отражен план земельного участка с расположенным на нем объектом капитального строительства. </p></th><th><p>План (чертеж, схема) земельного участка в ЕГРН.</p></th></tr><tr><td><figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image7.webp" type="button"><img alt="Иллюстрация 7 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image7.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 07</span><span>Иллюстрация из исходного заключения</span></figcaption></figure></td><td><figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image8.webp" type="button"><img alt="Иллюстрация 8 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image8.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 08</span><span>Иллюстрация из исходного заключения</span></figcaption></figure></td></tr><tr><td colspan="2"><p>Следовательно, в ПКК и в ЕГРН сходятся сведения.</p></td></tr></tbody></table></div>
+<div class="table-scroll"><table class="data-table"><tbody><tr><th><p>Публичная кадастровая карта (рис. 5)</p></th><th><p><a class="source-link" href="https://riga-family.ru/" rel="noopener" target="_blank">https://riga-family.ru/</a></p></th></tr><tr><td><figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image9.webp" type="button"><img alt="Иллюстрация 9 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image9.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 09</span><span>Иллюстрация из исходного заключения</span></figcaption></figure></td><td><figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image10.webp" type="button"><img alt="Иллюстрация 10 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image10.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 10</span><span>Иллюстрация из исходного заключения</span></figcaption></figure><figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image11.webp" type="button"><img alt="Иллюстрация 11 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image11.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 11</span><span>Иллюстрация из исходного заключения</span></figcaption></figure></td></tr></tbody></table></div>
+<div class="table-scroll"><table class="data-table"><tbody><tr><th><p>Также представляется важным отметить, что исследуемый земельный участок расположен в кадастровом квартале 50:08:0090218, схема которого также отражена на Публичной кадастровой карте.</p></th><th><p>Информация Публичной кадастровой карты относительно категории земель, разрешенного использования, статуса земельного участка совпадает с данными, отраженной в выписках из ЕГРН. </p></th></tr><tr><td><figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image12.webp" type="button"><img alt="Иллюстрация 12 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image12.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 12</span><span>Иллюстрация из исходного заключения</span></figcaption></figure></td><td><figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image13.webp" type="button"><img alt="Иллюстрация 13 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image13.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 13</span><span>Иллюстрация из исходного заключения</span></figcaption></figure></td></tr></tbody></table></div></div>
+
+</section><section class="chapter" id="chapter-03">
+<div class="chapter-topline"><span>ПРАВОВОЕ ИССЛЕДОВАНИЕ</span><span class="chapter-index">РАЗДЕЛ 03 / 10</span></div>
+<h2 class="chapter-title">3. Информация с Сервиса «Градпроработка» сайта «Геопортал Подмосковья»</h2>
+<div class="chapter-content"><div class="table-scroll"><table class="data-table"><tbody><tr><th colspan="2"><p>3. 1. Справка о земельном участке 50:08:0090218:791</p></th></tr><tr><td><p>Пересечения с территориальными зонами и их основные ВРИ (в соответствии с ПЗЗ)</p></td><td><div class="cell-list">Наименование территориальной зоны: СХ-2 (Зона, предназначенная для ведения садоводства);</div><div class="cell-list">Площадь наложения: 1393.13м²;</div><div class="cell-list">Процент наложения: 100%.</div></td></tr><tr><td><p>Основные виды разрешенного использования:</p></td><td><div class="cell-list">Предоставление коммунальных услуг </div><div class="cell-list">Обеспечение деятельности в области гидрометеорологии и смежных с ней областях</div><div class="cell-list">Площадки для занятий спортом</div><div class="cell-list">Связь</div><div class="cell-list">Автомобильный транспорт</div><div class="cell-list">Трубопроводный транспорт</div><div class="cell-list">Водные объекты</div><div class="cell-list">Земельные участки (территории) общего пользования</div><div class="cell-list">Улично-дорожная сеть </div><div class="cell-list">Благоустройство территории </div><div class="cell-list">Земельные участки общего назначения </div><div class="cell-list">Ведение огородничества </div><div class="cell-list">Ведение садоводства </div></td></tr><tr><td><p>Пересечение с ЗОУИТ и территориями</p></td><td><p>Зона санитарной охраны источников питьевого и хозяйственно-бытового водоснабжения, в отношении подземных водных объектов зоны специальной охраны</p></td></tr><tr><td><p>Название ЗОУИТ/территории: </p></td><td><p>Третий пояс зоны санитарной охраны источника питьевого и хозяйственно-бытового водоснабжения – подольско-мячковского водоносного комплекса, эксплуатируемого скважинами № Г-20-14 и № Г-21-14;</p><p>Площадь пересечения: 1393м²;</p><p>Процент пересечения: 100%.</p></td></tr><tr><td colspan="2"><figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image14.webp" type="button"><img alt="Иллюстрация 14 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image14.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 14</span><span>Иллюстрация из исходного заключения</span></figcaption></figure></td></tr></tbody></table></div>
+<div class="table-scroll"><table class="data-table"><tbody><tr><th colspan="3"><p>3.2. Анализ образовательных учреждений рядом с ЗУ. Дошкольные учреждения.</p></th></tr><tr><td colspan="3"><p>С первым расстояние 6,7 км = 8-12 мин на автомобиле</p></td></tr><tr><td><figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image15.webp" type="button"><img alt="Иллюстрация 15 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image15.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 15</span><span>Иллюстрация из исходного заключения</span></figcaption></figure></td><td colspan="2"><figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image16.webp" type="button"><img alt="Иллюстрация 16 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image16.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 16</span><span>Иллюстрация из исходного заключения</span></figcaption></figure></td></tr><tr><td colspan="3"><p>Со вторым расстояние 8,6 км = 12-16 мин</p></td></tr><tr><td colspan="2"><figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image17.webp" type="button"><img alt="Иллюстрация 17 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image17.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 17</span><span>Иллюстрация из исходного заключения</span></figcaption></figure></td><td><figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image18.webp" type="button"><img alt="Иллюстрация 18 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image18.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 18</span><span>Иллюстрация из исходного заключения</span></figcaption></figure></td></tr></tbody></table></div>
+<div class="table-scroll"><table class="data-table"><tbody><tr><th><p>3.3. Экологический паспорт городского округа Истра</p></th></tr><tr><td><p>В округе экологическая ситуация по многим показателям считается удовлетворительной. Здесь нет крупных фабрик и заводов, рельеф способствует естественной вентиляции, реки создают оптимальную влажность, многоярусные елово‒широколиственные леса простираются на десятки километров и смыкаются с лесопарковой зоной столицы. Влияние города Москва не столь существенно и может быть связано лишь с выносом воздушными массами загрязняющих веществ при соответствующем ветровом режиме. По степени преобразования природной среды территория относится к природно‒техногенной, с высокой и средней степенью устойчивости к техногенным нагрузкам. Большая часть земель округа занята лесным фондом и сельхозпредприятиями, доля земель индустрии в округе составляет всего 4 ‒ 6 %. Учитывая наличие лесопарковой зоны, выполняющей защитные функции, относится к достаточно благополучным районам Подмосковья.</p></td></tr></tbody></table></div>
+<div class="table-scroll"><table class="data-table"><tbody><tr><th colspan="2"><p>3.4. Результаты проведения плановых (рейдовых) осмотров ЗУ за 2022 год.</p></th></tr><tr><td><figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image19.webp" type="button"><img alt="Иллюстрация 19 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image19.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 19</span><span>Иллюстрация из исходного заключения</span></figcaption></figure></td><td><p>Признаки нарушений:</p><p>Неиспользование земельного участка, предназначенного для жилищного или иного строительства, садоводства, огородничества</p></td></tr></tbody></table></div>
+<div class="table-scroll"><table class="data-table"><tbody><tr><th colspan="2"><p>3.5. Пожарные подразделения</p></th></tr><tr><td><figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image20.webp" type="button"><img alt="Иллюстрация 20 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image20.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 20</span><span>Иллюстрация из исходного заключения</span></figcaption></figure></td><td><p>8,71 км</p><p>Расстояние в Яндекс. Карте +- такое же</p></td></tr><tr><td><figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image21.webp" type="button"><img alt="Иллюстрация 21 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image21.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 21</span><span>Иллюстрация из исходного заключения</span></figcaption></figure></td><td><p>9, 66 км</p></td></tr></tbody></table></div>
+<div class="table-scroll"><table class="data-table"><tbody><tr><th colspan="2"><p>3.6. Территориальная зона ПЗЗ</p></th></tr><tr><td><figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image22.webp" type="button"><img alt="Иллюстрация 22 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image22.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 22</span><span>Иллюстрация из исходного заключения</span></figcaption></figure></td><td><p>ЗУ входит по 100% наложения в зону, предназначенную для ведения садоводства</p></td></tr></tbody></table></div>
+<div class="table-scroll"><table class="data-table"><tbody><tr><th colspan="2"><p>Градостроительные планы ЗУ</p></th></tr><tr><td><figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image23.webp" type="button"><img alt="Иллюстрация 23 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image23.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 23</span><span>Иллюстрация из исходного заключения</span></figcaption></figure></td><td><p>Описание территории: Московская область, Истринский район, сельское поселение Ядроминское. Муниципальное образование:</p><p>Городской округ Истра. </p><p>Кадастровый номер ЗУ: 50:08:0090218:163</p><p>Документ: РФ-50-3-59-0-00-2021-39146</p></td></tr></tbody></table></div></div>
+
+</section><section class="chapter" id="chapter-04">
+<div class="chapter-topline"><span>ПРАВОВОЕ ИССЛЕДОВАНИЕ</span><span class="chapter-index">РАЗДЕЛ 04 / 10</span></div>
+<h2 class="chapter-title">4. Информация из Правил землепользования и застройки и из генерального плана</h2>
+<div class="chapter-content"><p class="">В 2026 году в справочных материалах по участкам округа по-прежнему используется генеральный план 2019 года. Это означает, что новые локальные решения по отдельным населенным пунктам, проекты планировки и изменения ПЗЗ нужно проверять отдельно, а не считать их новой полной редакцией генплана.</p>
+<p class="">Правила землепользования и застройки территории (части территории) муниципального округа Истра утверждены постановлением администрации от 19 февраля 2026 года № 595/2. ПЗЗ и генплан связаны, но решают разные задачи: генплан задает перспективную структуру территории, а ПЗЗ устанавливают действующие территориальные зоны и градостроительные регламенты.</p>
+<p class="">В старых документах может использоваться название «городской округ Истра», а в документах 2026 года — «муниципальный округ Истра». </p>
+<div class="table-scroll"><table class="data-table"><tbody><tr><th><p>Правила землепользования и застройки</p></th></tr><tr><td><p>Постановление администрации муниципального округа Истра МО от 19.02.2026 № 595/2</p><p>"Об утверждении правил землепользования и застройки территории (части территории) муниципального округа Истра Московской области"</p></td></tr></tbody></table></div>
+<figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image24.webp" type="button"><img alt="Иллюстрация 24 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image24.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 24</span><span>Иллюстрация из исходного заключения</span></figcaption></figure>
+<figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image25.webp" type="button"><img alt="Иллюстрация 25 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image25.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 25</span><span>Иллюстрация из исходного заключения</span></figcaption></figure>
+<h3 class="doc-subheading">4.1. СХ-2 - зона, предназначенная для ведения садоводства</h3>
+<p class="">Зона, предназначенная для ведения садоводства СХ-2, установлена для обеспечения возможности размещения объектов сельскохозяйственного назначения и для ведения гражданами садоводства. </p>
+<p class="">Предельное количество этажей объектов капитального строительства в границах территориальных зон, предназначенных для ведения садоводства, составляет 3 этажа, если иное не указано на карте градостроительного зонирования.</p>
+<p class="">Земельный участок предназначен для возведения одного жилого дома, а также размещения вспомогательных построек, необходимых для его обслуживания, а именно: индивидуальных гаражей и хозяйственных построек.</p>
+<div class="table-scroll"><table class="data-table"><tbody><tr><th><span class="empty-cell">—</span></th><th><span class="empty-cell">—</span></th><th><span class="empty-cell">—</span></th><th><span class="empty-cell">—</span></th><th><span class="empty-cell">—</span></th><th><span class="empty-cell">—</span></th><th><span class="empty-cell">—</span></th></tr><tr><td><p>N п/п</p></td><td><p>Наименование ВРИ</p></td><td><p>Код (числовое обозначение ВРИ)</p></td><td colspan="2"><p>Предельные размеры земельных участков (кв. м)</p></td><td><p>Максимальный процент застройки, в том числе в зависимости от количества надземных этажей</p></td><td><p>Минимальные отступы от границ земельного участка (м)</p></td></tr><tr><td><span class="empty-cell">—</span></td><td><span class="empty-cell">—</span></td><td><span class="empty-cell">—</span></td><td><p>min</p></td><td><p>max</p></td><td><span class="empty-cell">—</span></td><td><span class="empty-cell">—</span></td></tr><tr><td><p>1</p></td><td><p>Ведение садоводства</p></td><td><p>13.2 &lt;*&gt;</p></td><td><p>600</p></td><td><p>500000</p></td><td><p>40%</p></td><td><p>3</p></td></tr></tbody></table></div>
+<div class="table-scroll"><table class="data-table"><tbody><tr><td><span class="empty-cell">—</span></td><td><span class="empty-cell">—</span></td><td><span class="empty-cell">—</span></td><td><span class="empty-cell">—</span></td><td><span class="empty-cell">—</span></td><td><span class="empty-cell">—</span></td><td><span class="empty-cell">—</span></td></tr></tbody></table></div>
+<p class="">Решение Совета депутатов городского округа Истра Московской области от 20 декабря 2019 года № 1/16 „Об утверждении генерального плана городского округа Истра Московской области“</p>
+<p class="">4.1.3 Газоснабжение</p>
+<div class="table-scroll"><table class="data-table"><tbody><tr><th><p>Вид, наименование, назначение (характеристика объекта)</p></th><th><p>Вид работ</p></th><th><p>Кол-во</p></th><th><p>Местоположение</p></th><th><p>Срок реализации</p></th><th><p>Функциональная зона</p></th></tr><tr><td><p>Газорегуляторный пункт (ГРП, ШРП)</p></td><td><p>строительство</p></td><td><p>1 шт.</p></td><td><p>д. Рыжково</p></td><td><p>2038</p></td><td><p>СХ - 2</p></td></tr></tbody></table></div>
+<p class="">Проектные предложения по развитию газораспределительных сетей основываются на расчёте приростов потребности в природном газе городского округа Истра, связанных с объектами нового строительства. Планируется обеспечить сохраняемую и новую жилую застройку, промышленные предприятия, отопительные котельные (проектируемые и сущ.)</p>
+<div class="table-scroll"><table class="data-table"><tbody><tr><th colspan="2"><span class="empty-cell">—</span></th><th><span class="empty-cell">—</span></th><th colspan="2"><span class="empty-cell">—</span></th><th colspan="2"><span class="empty-cell">—</span></th><th colspan="2"><span class="empty-cell">—</span></th><th><span class="empty-cell">—</span></th></tr><tr><td colspan="2"><p>Функциональная зона</p></td><td><p>N</p></td><td colspan="2"><p>Местоположение</p></td><td colspan="2"><p>Тип реорганизации территории</p></td><td colspan="2"><p>Площадь зоны, га</p></td><td><p>Параметры развития функциональной зоны</p></td><td colspan="2"><p>Планируемые для размещения объекты:<br/>Федерального(Ф), Регионального(Р),<br/>Местного значения (М)</p></td></tr><tr><td colspan="2"><p>Зона садоводческих, огороднических некоммерческих объединений граждан<br/>СХ-2</p></td><td colspan="5"><p>Существующая застройка</p></td><td colspan="2"><p>13 424,9</p></td><td><p>Сохранение функционального использования</p></td><td colspan="2"><span class="empty-cell">—</span></td></tr><tr><td colspan="2"><span class="empty-cell">—</span></td><td><span class="empty-cell">—</span></td><td colspan="2"><span class="empty-cell">—</span></td><td colspan="2"><span class="empty-cell">—</span></td><td colspan="2"><span class="empty-cell">—</span></td><td><span class="empty-cell">—</span></td><td colspan="2"><span class="empty-cell">—</span></td></tr><tr><td><span class="empty-cell">—</span></td><td colspan="3"><p>вблизи д. Рыжково</p></td><td colspan="2"><p>Новое строительство</p></td><td colspan="2"><p>2,5</p></td><td colspan="3"><p>Этажность жилого дома -<br/>не более 3 этажей</p></td><td><p>-</p></td></tr></tbody></table></div>
+<h3 class="doc-subheading">4.2. Возможность строительства загородного дома, реконструкции существующего дома и размещения вспомогательных построек</h3>
+<p class="">Правовой режим участка в принципе допускает размещение жилого дома, поскольку ВРИ «для дачного хозяйства» признается равнозначным ВРИ садового земельного участка, а законодательство о садоводстве предусматривает возможность размещения на таких участках жилых домов.</p>
+<p class="">Вместе с тем на анализируемом участке уже расположен зарегистрированный жилой дом с кадастровым номером 50:08:0090218:1040. Поэтому приобретателю следует разграничивать возможность реконструкции существующего дома и возможность строительства еще одного самостоятельного жилого дома.</p>
+<p class="">Исходя из приведенного в заключении текста ПЗЗ, на участке допускается размещение одного жилого дома, а также необходимых вспомогательных построек, включая гараж и хозяйственные постройки. Следовательно, возможность возведения второго самостоятельного жилого дома не представляется возможным. Основным вариантом изменения существующего объекта следует рассматривать его реконструкцию.</p>
+<p class="">В силу статьи 107 ЗК РФ, если разрешенное использование или параметры объекта не соответствуют ограничениям установленной зоны с особыми условиями использования территории, реконструкция допускается только путем приведения объекта в соответствие с такими ограничениями. В вашем случае дата отражения ограничения в ЕГРН — 10.11.2025, а дата регистрации дома — 18.12.2025. Соответственно, жилой дом был зарегистрирован после установления ограничений.</p>
+<p class="">Кроме того, поскольку весь участок находится в третьем поясе зоны санитарной охраны, новое строительство, связанное с нарушением почвенного покрова, должно быть согласовано в порядке, предусмотренном пунктом 3.2.2.2 СанПиН 2.1.4.1110-02. Отдельно подлежит проверке возможность устройства канализации и системы водоотведения таким образом, чтобы исключить загрязнение подземного водоносного горизонта.</p>
+<p class="">Жилой дом предназначен для бытовых нужд, не выше 20 метров, не более трех этажей. И его нельзя разделить на самостоятельные объекты недвижимости. </p>
+<p class="">ВРИ «для дачного хозяйства» означает, что участок предназначен для дачного использования и приравнен законом к садовому земельному участку. Это дает право, в частности:</p>
+<p class="">использовать участок для личного отдыха и проживания в жилом доме;</p>
+<p class="">содержать участок без обязательного выращивания урожая;</p>
+<p class="">размещать предусмотренные законом хозяйственные постройки;</p>
+<p class="">выращивать растения по своему усмотрению.</p></div>
+
+</section><section class="chapter" id="chapter-05">
+<div class="chapter-topline"><span>ПРАВОВОЕ ИССЛЕДОВАНИЕ</span><span class="chapter-index">РАЗДЕЛ 05 / 10</span></div>
+<h2 class="chapter-title">5. Кадастровая стоимость земельного участка</h2>
+<div class="chapter-content"><p class="">Анализируемый земельный участок был образован 15 апреля 2022 г. (рис. 1). Согласно Выпискам из Единого государственного реестра недвижимости о кадастровой стоимости объекта недвижимости, информация о кадастровой стоимости земельного участка с кадастровым номером 50:08:0090218:791 ранее вышеуказанного периода времени не имеется, что также отражено в выписке из ЕГРН о кадастровой стоимости объекта недвижимости по состоянию на:</p>
+<div class="table-scroll"><table class="data-table"><tbody><tr><th><p>01.01.2020 г. </p></th><th><figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image26.webp" type="button"><img alt="Иллюстрация 26 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image26.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 26</span><span>Иллюстрация из исходного заключения</span></figcaption></figure></th></tr><tr><td><p>01.01.2021 г.</p></td><td><figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image27.webp" type="button"><img alt="Иллюстрация 27 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image27.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 27</span><span>Иллюстрация из исходного заключения</span></figcaption></figure></td></tr><tr><td><p>01.01.2022 г.</p></td><td><figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image28.webp" type="button"><img alt="Иллюстрация 28 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image28.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 28</span><span>Иллюстрация из исходного заключения</span></figcaption></figure></td></tr></tbody></table></div>
+<div class="table-scroll"><table class="data-table"><tbody><tr><th><p>15.04.2022 г.</p></th><th><p>943562,48 руб.</p></th></tr><tr><td><p>01.01.2023 г.</p></td><td><p>1480842,58 руб.</p></td></tr><tr><td><p>01.01.2024 г.</p></td><td><p>1480842,58 руб.</p></td></tr><tr><td><p>01.01.2025 г.</p></td><td><p>1480842,58 руб.</p></td></tr><tr><td><p>01.01.2026 г.</p></td><td><p>1480842,58 руб.</p></td></tr></tbody></table></div>
+<div class="table-scroll"><table class="data-table"><tbody><tr><th><figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image29.webp" type="button"><img alt="Иллюстрация 29 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image29.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 29</span><span>Иллюстрация из исходного заключения</span></figcaption></figure></th><th><figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image30.webp" type="button"><img alt="Иллюстрация 30 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image30.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 30</span><span>Иллюстрация из исходного заключения</span></figcaption></figure></th></tr><tr><td><figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image31.webp" type="button"><img alt="Иллюстрация 31 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image31.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 31</span><span>Иллюстрация из исходного заключения</span></figcaption></figure></td><td><figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image32.webp" type="button"><img alt="Иллюстрация 32 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image32.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 32</span><span>Иллюстрация из исходного заключения</span></figcaption></figure></td></tr><tr><td colspan="2"><figure class="evidence reveal-in"><button aria-label="Открыть изображение в крупном размере" class="evidence-open" data-full="assets/image33.webp" type="button"><img alt="Иллюстрация 33 из исходного правового заключения" decoding="async" loading="lazy" src="assets/image33.webp"/></button><figcaption><span class="evidence-index">МАТЕРИАЛ 33</span><span>Иллюстрация из исходного заключения</span></figcaption></figure></td></tr></tbody></table></div></div>
+
+</section><section class="chapter" id="chapter-06">
+<div class="chapter-topline"><span>ПРАВОВОЕ ИССЛЕДОВАНИЕ</span><span class="chapter-index">РАЗДЕЛ 06 / 10</span></div>
+<h2 class="chapter-title">6. Земельный налог</h2>
+<div class="chapter-content"><div class="table-scroll"><table class="data-table"><tbody><tr><th><p>Кадастровая стоимость ЗУ, руб.</p></th><th><p>1 480 842,58 </p></th></tr><tr><td><p>Площадь участка, м²</p></td><td><p>1 393</p></td></tr><tr><td><p>Категория земель </p></td><td><p>земли сельскохозяйственного назначения</p></td></tr><tr><td><p>ВРИ</p></td><td><p>для дачного хозяйства</p></td></tr></tbody></table></div>
+<p class="">Формула расчета земельного налога:</p>
+<p class="">Земельный налог = кадастровая стоимость × налоговая ставка × коэффициент владения.<br/><br/>Согласно ст. 2 Решения Совета депутатов городского округа Истра Московской области от 09.11.2017 № 17/12 «Об установлении земельного налога на территории муниципального округа Истра», для определенных категорий земельных участков, не используемых в предпринимательской деятельности, предусмотрена пониженная налоговая ставка.</p>
+<p class="">В соответствии с ч. 7 ст. 54 Федерального закона от 29.07.2017 № 217-ФЗ «О ведении гражданами садоводства и огородничества для собственных нужд и о внесении изменений в отдельные законодательные акты Российской Федерации» виды разрешенного использования «для дачного хозяйства» и «для садоводства» признаются равнозначными.</p>
+<p class="">Таким образом, при условии использования участка для личных нужд и отсутствия предпринимательской деятельности имеются основания для применения пониженной налоговой ставки 0,3% в соответствии с муниципальным решением.</p>
+<p class="">Расчет земельного налога 2011, 2017 и 2020 годы. Расчет земельного налога за указанные годы не производится, поскольку земельный участок с данным кадастровым номером еще не существовал как самостоятельный объект недвижимости. Участок образован только 15.04.2022.</p>
+<p class="">Расчет земельного налога 2024 год. Право собственности зарегистрировано 13.06.2024. В соответствии с п. 7 ст. 396 НК РФ июнь учитывается как полный месяц владения, поскольку право зарегистрировано до 15-го числа включительно. Коэффициент владения составляет 7/12. Согласно редакции Решения № 17/12, действовавшей в 2024 году, для соответствующих категорий участков предусматривалась ставка 0,2%.<br/>Расчет: 1 480 842,58 × 0,2% × 7/12 = 1 728 руб. </p>
+<p class="long-copy">Расчет земельного налога 2025 год. С 1 января 2025 года применяется редакция Решения № 17/12, утвержденная Решением Совета депутатов от 29.11.2024 № 1/17. Для соответствующих земельных участков, используемых для садоводства и не применяемых в предпринимательской деятельности, предусмотрена ставка 0,3%.<br/>Поскольку участок находился в собственности весь календарный год, коэффициент владения составляет 12/12. Расчет: 1 480 842,58 × 0,3% × 12/12 = 4 443 руб. </p>
+<p class="long-copy">Расчет земельного налога 2026 год. Для расчета применяется редакция Решения № 17/12, действовавшая в 2026 году. С учетом вида разрешенного использования участка и положений части 7 статьи 54 Федерального закона № 217-ФЗ имеются основания для применения ставки 0,3% при условии отсутствия предпринимательского использования.<br/>Изменения, внесенные Решением Совета депутатов от 12.11.2026 № 1/14, распространяются на правоотношения с 1 января 2027 года.<br/>Коэффициент владения составляет 12/12. Расчет: 1 480 842,58 × 0,3% × 12/12 = 4 443 руб.</p>
+<p class="">Таким образом, земельный участок образован 15.04.2022, а право собственности зарегистрировано 13.06.2024. До 2024 года самостоятельный объект налогообложения отсутствовал. Основным основанием для применения пониженной ставки является вид разрешенного использования «для дачного хозяйства», приравненный законодательством к садоводству, а также использование участка для личных нужд без осуществления предпринимательской деятельности.</p>
+<div class="table-scroll"><table class="data-table"><tbody><tr><th colspan="2"><p>Итоговые суммы земельного налога</p></th></tr><tr><td><p>Год</p></td><td><p>Сумма налога</p></td></tr><tr><td><p>2011</p></td><td><p>Отсутствует</p></td></tr><tr><td><p>2017</p></td><td><p>Отсутствует</p></td></tr><tr><td><p>2020</p></td><td><p>Отсутствует</p></td></tr><tr><td><p>2024</p></td><td><p>1728 руб.</p></td></tr><tr><td><p>2025</p></td><td><p>4443 руб.</p></td></tr><tr><td><p>2026</p></td><td><p>4443 руб.</p></td></tr></tbody></table></div></div>
+
+</section><section class="chapter" id="chapter-07">
+<div class="chapter-topline"><span>ПРАВОВОЕ ИССЛЕДОВАНИЕ</span><span class="chapter-index">РАЗДЕЛ 07 / 10</span></div>
+<h2 class="chapter-title">7. Анализ кадастровой стоимости</h2>
+<div class="chapter-content"><p class="">Кадастровая стоимость появилась вместе с образованием ЗУ, соответственно, на 15.04.2022 года кадастровая стоимость составляла 943562,48 руб., в 2023 г. в результате переоценки кадастровая стоимость участка увеличилась на 537280,10 руб., что составляет приблизительно 57% (=56,94 %). При этом с 1 января 2023 года по 2026 год включительно ее размер оставался неизменным. На момент приобретения ЗУ кадастровая стоимость составляла 1480842,58 руб.</p>
+<p class="long-copy">1. Распоряжение Министерства имущественных отношений Московской области от 28.11.2022 № 15ВР-2452 «Об утверждении результатов определения кадастровой стоимости». Данным распоряжением утверждены результаты государственной кадастровой оценки земельных участков Московской области по состоянию на 1 января 2022 года, применяемые с 1 января 2023 года.<br/><br/>2. Распоряжение Министерства имущественных отношений Московской области от 28.11.2022 № 15ВР-2453 «Об утверждении средних значений кадастровой стоимости», которым утверждены средние удельные показатели кадастровой стоимости земельных участков. </p>
+<p class="long-copy">Таким образом, увеличение кадастровой стоимости с 943 562,48 руб. до 1 480 842,58 руб. связано с проведением очередного тура государственной кадастровой оценки земель Московской области. При этом указанное увеличение само по себе не свидетельствует о допущении ошибки при оценке, поскольку кадастровая стоимость определяется в рамках массовой оценки с учетом характеристик земельного участка и его местоположения.<br/><br/>8. Сопоставление кадастровой стоимости с предложениями на рынке недвижимости (ЦИАН)</p>
+<p class="">Для анализа рыночной ситуации целесообразно рассмотреть предложения о продаже земельных участков непосредственно в коттеджном поселке «Рига Фэмили», а также в деревне Рыжково и близлежащих населенных пунктах Истринского муниципального округа.</p>
+<p class="letter-point">А. Земельные участки в коттеджном поселке «Рига Фэмили».</p>
+<p>Согласно размещенным на сайте ЦИАН объявлениям о продаже земельных участков непосредственно в коттеджном поселке «Рига Фэмили», представлены следующие ценовые показатели:</p>
+<ul class="doc-bullets"><li>количество предложений — 6 земельных участков;</li><li>минимальная цена предложения — 3 600 000 руб.;</li><li>максимальная цена предложения — 9 400 000 руб.;</li><li>средняя цена предложения — около 5 000 000 руб.;</li><li>площадь предлагаемых участков — от 7,5 до 16,5 сотки.</li></ul>
+<p class="source-line">Источник: <a class="source-link" href="https://dedovsk.cian.ru/kupit-zemelniy-uchastok-moskovskaya-oblast-istra-riga-femili-01468351/" rel="noopener" target="_blank">https://dedovsk.cian.ru/kupit-zemelniy-uchastok-moskovskaya-oblast-istra-riga-femili-01468351/</a></p>
+<p class="letter-point">Б. Земельные участки в деревне Рыжково.</p>
+<p>На сайте ЦИАН также представлены предложения о продаже земельных участков непосредственно в деревне Рыжково:</p>
+<ul class="doc-bullets"><li>земельный участок площадью 14 соток — 1 800 000 руб., кадастровый номер 50:08:0090341:396;</li></ul>
+<p class="">• земельный участок площадью 15 соток — 2 500 000 руб., кадастровый номер 50:08:0090341:392.</p>
+<p class="">Таким образом, стоимость предложения составляет приблизительно 128 571 руб. за сотку для первого участка и 166 667 руб. за сотку для второго участка.</p>
+<p class="source-line">Источник: <a class="source-link" href="https://dedovsk.cian.ru/kupit-zemelniy-uchastok-moskovskaya-oblast-istra-ryzhkovo-01275071/" rel="noopener" target="_blank">https://dedovsk.cian.ru/kupit-zemelniy-uchastok-moskovskaya-oblast-istra-ryzhkovo-01275071/</a></p>
+<p class="letter-point">В. Оценка результатов сопоставления<br/>Приведенные предложения позволяют установить, что в пределах коттеджного поселка «Рига Фэмили» земельные участки предлагаются к продаже по ценам, существенно превышающим кадастровую стоимость исследуемого земельного участка в размере 1 480 842,58 руб. Даже минимальная цена предложения в самом коттеджном поселке составляет 3 600 000 руб., то есть приблизительно в 2,43 раза превышает кадастровую стоимость рассматриваемого объекта.</p></div>
+
+</section><section class="chapter" id="chapter-08">
+<div class="chapter-topline"><span>ПРАВОВОЕ ИССЛЕДОВАНИЕ</span><span class="chapter-index">РАЗДЕЛ 08 / 10</span></div>
+<h2 class="chapter-title">9. Положительные стороны приобретения земельного участка</h2>
+<div class="chapter-content"><p class="">Земельный участок имеет самостоятельный кадастровый номер 50:08:0090218:791, площадь 1 393 кв. м, категория земель — земли сельскохозяйственного назначения, ВРИ — «для дачного хозяйства». Указанный ВРИ приравнивается к виду разрешенного использования садового земельного участка. Следовательно, категория земель сельскохозяйственного назначения сама по себе не препятствует размещению на участке жилого дома.</p>
+<p class="">Согласно представленным сведениям сервиса «Градпроработка», весь участок расположен в территориальной зоне СХ-2, предназначенной для ведения садоводства. Приведенный в заключении градостроительный регламент предусматривает возможность размещения жилого дома и вспомогательных построек. Площадь участка превышает указанное в представленном регламенте минимальное значение 600 кв. м.</p>
+<p class="">На участке уже зарегистрирован жилой дом с кадастровым номером 50:08:0090218:1040, площадью 282,8 кв. м. Наличие существующего зарегистрированного объекта недвижимости является положительным обстоятельством для приобретателя, поскольку участок фактически используется под жилую застройку. </p>
+<p class="">Дата внесения ограничения о третьем поясе зоны санитарной охраны в ЕГРН — 10.11.2025 — предшествует дате регистрации существующего жилого дома — 18.12.2025.</p>
+<p class="">Согласно выписке о переходе прав на участок, сведения о судебных притязаниях и арестах отсутствуют. </p>
+<p class="">По сведениям экологического паспорта муниципального округа, экологическая обстановка на территории округа в целом характеризуется как удовлетворительная. </p></div>
+
+</section><section class="chapter" id="chapter-09">
+<div class="chapter-topline"><span>ПРАВОВОЕ ИССЛЕДОВАНИЕ</span><span class="chapter-index">РАЗДЕЛ 09 / 10</span></div>
+<h2 class="chapter-title">10. Отрицательные стороны и правовые риски приобретения</h2>
+<div class="chapter-content"><p class="long-copy">Весь земельный участок расположен в границах третьего пояса зоны санитарной охраны источника питьевого и хозяйственно-бытового водоснабжения — Подольско-Мячковского водоносного комплекса, эксплуатируемого скважинами № Г-20-14 и № Г-21-14. Ограничение прав отражено в ЕГРН с 10.11.2025. Это наиболее существенное ограничение для планируемого использования участка, поскольку новое строительство, связанное с нарушением почвенного покрова, требует обязательного санитарного согласования, а отдельные виды деятельности запрещены.</p>
+<p class="">Доступ к участку обеспечивается через другие земельные участки поселка, которые, согласно материалам заключения, используются как проезды. При этом зарегистрированное право прохода и проезда в документах не подтверждено. Приобретение участка без предварительного оформления права проезда создает риск споров с собственниками соответствующих земельных участков.</p>
+<p class="">Согласно положениям ПЗЗ в садовом земельном участке предусматривается размещение одного жилого дома. Поскольку на анализируемом участке уже зарегистрирован жилой дом, возможность строительства второго самостоятельного жилого дома не представляется возможным.</p></div>
+
+</section><section class="chapter" id="chapter-10">
+<div class="chapter-topline"><span>ПРАВОВОЕ ИССЛЕДОВАНИЕ</span><span class="chapter-index">РАЗДЕЛ 10 / 10</span></div>
+<h2 class="chapter-title">11. Итоговая рекомендация</h2>
+<div class="chapter-content"><p class="">Если основная цель приобретателя — использование уже существующего жилого дома, покупка целесообразна. Если же основная цель приобретения — строительство нового самостоятельного загородного дома либо существенная реконструкция существующего дома, от приобретения участка рекомендуется воздержаться. </p>
+<p class="long-copy">Использование участка для ведения садоводства, размещения жилого дома и хозяйственных построек соответствует его целевому назначению. Риск нецелевого использования может возникнуть в случае эксплуатации участка в целях, не предусмотренных установленным ВРИ. Однако собственник не обязан осуществлять фактическое выращивание сельскохозяйственных культур или садовых растений. Отсутствие такой деятельности само по себе не свидетельствует о нецелевом использовании земельного участка. </p>
+<p class="">Итоговая оценка: земельный участок рекомендуется для приобретения.</p></div>
+
+</section></main>
+
+<footer class="footer">
+<div class="footer-kicker">С благодарностью за знания и внимание</div>
+<h2>Елена Игоревна, спасибо большое!</h2>
+<div class="footer-thanks">Немного красоты среди важных дел.</div>
+<div aria-label="Семнадцать цветов в благодарность преподавателю" class="flower-garden">
+<div class="flower-row"><span style="animation-delay:-0.0s">🌷</span> <span style="animation-delay:-0.37s">🌼</span> <span style="animation-delay:-0.74s">🌸</span> <span style="animation-delay:-1.1099999999999999s">🌺</span> <span style="animation-delay:-1.48s">🌻</span> <span style="animation-delay:-1.85s">🪷</span> <span style="animation-delay:-2.2199999999999998s">🌹</span> <span style="animation-delay:-0.0s">🪻</span> <span style="animation-delay:-0.37s">💮</span></div>
+<div class="flower-row" style="margin-top:13px"><span style="animation-delay:-0.0s">🏵️</span> <span style="animation-delay:-0.49s">🌼</span> <span style="animation-delay:-0.98s">🌷</span> <span style="animation-delay:-1.47s">🌸</span> <span style="animation-delay:-1.96s">🌺</span> <span style="animation-delay:-2.45s">🌻</span> <span style="animation-delay:-2.94s">🪻</span> <span style="animation-delay:-0.0s">🌹</span></div>
+</div>
+<div class="footer-small">Гукасян Карине · 417 группа · Юридический факультет МГУ</div>
+</footer>
+<div aria-label="Увеличенное изображение" aria-modal="true" class="modal" id="imageModal" role="dialog"><button aria-label="Закрыть" class="modal-close" id="modalClose">×</button><img alt="Увеличенная иллюстрация из правового заключения" id="modalImage"/></div>
+
+<script>(() => {
+  const progress = document.getElementById('progressFill');
+  const anchors = [...document.querySelectorAll('.chapter')];
+  const navLinks = [...document.querySelectorAll('.chapter-tab')];
+
+  function updateProgress() {
+    const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+    const ratio = maxScroll > 0 ? window.scrollY / maxScroll : 0;
+    progress.style.width = `${Math.max(0, Math.min(100, ratio * 100))}%`;
+  }
+  window.addEventListener('scroll', updateProgress, { passive: true });
+  window.addEventListener('resize', updateProgress);
+  updateProgress();
+
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const id = entry.target.id;
+        navLinks.forEach(link => {
+          const active = link.getAttribute('href') === `#${id}`;
+          link.classList.toggle('active', active);
+          if (active) link.setAttribute('aria-current', 'location');
+          else link.removeAttribute('aria-current');
+        });
+      });
+    }, { rootMargin: '-18% 0px -70% 0px', threshold: 0 });
+    anchors.forEach(section => observer.observe(section));
+  }
+
+  const modal = document.getElementById('imageModal');
+  const modalImg = document.getElementById('modalImage');
+  function closeModal() {
+    modal.classList.remove('open');
+    modalImg.removeAttribute('src');
+    document.body.style.overflow = '';
+  }
+  document.addEventListener('click', event => {
+    const button = event.target.closest('.evidence-open');
+    if (button) {
+      modalImg.src = button.dataset.full;
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', event => {
+    if (event.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') closeModal();
+  });
+})();</script></body>
+</html>
